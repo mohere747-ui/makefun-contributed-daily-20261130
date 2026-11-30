@@ -1,0 +1,1 @@
+Buat edit kedua pada main.ts di repositori ini (path relatif: main.ts, bukan path absolut). Tambahkan satu komentar baris baru di dekat bagian where BOUNTY.json is copied, menjelaskan bahwa destinasi persis '/output/BOUNTY.json' dan tidak bergantung pada environment. Simpan dengan write_file / patch relatif.

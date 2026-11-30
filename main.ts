@@ -37,6 +37,8 @@ const outputPath = '/output/' + outputFileName;
 // Make sure the destination directory exists, creating parents recursively.
 fs.mkdirSync('/output', { recursive: true });
 
+// Destination is exactly '/output/BOUNTY.json' — it does not depend on any
+// environment variable, so the house always reads the same file.
 try {
   fs.copyFileSync(sourcePath, outputPath);
 } catch (error) {
