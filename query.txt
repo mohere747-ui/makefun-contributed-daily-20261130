@@ -1,0 +1,41 @@
+Kompetisi make.fun yang kubu kerjakan kali ini:
+bounty-contributed-daily-20261130-1600, judul
+"Get the most money contributed to the bounties you launch on make.fun".
+Window: 2026-11-30T16:00:00Z s.d 2026-12-01T16:00:00Z. Hadiah $100 bagi 50
+tempat teratas. Pemenang didorong oleh uang yang dijanjurkan oleh
+peserta masuk ke boontai yang kamu luncurkan, dibaca rumah jadi (house)
+saat deadline.
+
+Repositori untuk kubu ini sudah di-_clone_ di /home/hatch/workspace/makefun/contributed-daily-work
+(kepala cabang main, cocok ke GitHub mohere747-ui/makefun-contributed-daily-20261130).
+Buatlah entry yang dibutuhkan di dalam repositori ini.
+
+Yang harus ada di repository (root, bukan di subfolder):
+
+1. main.ts -- program entry. WAJIB CommonJS (require, __dirname), Node 22,
+   hanya menggunakan standar library node. Isi: menyalin BOUNTY.json dari
+   direktori root repository ke /output/BOUNTY.json. Cara: buat direktori
+   keluaran dengan recursive, salin BOUNTY.json, kalau gagal print pesan
+   teks singkat ke console dan exit 1. Itu saja yang harus dilakukan:
+   kubu ini berisi boontai-boontai yang kamu luncurkan, dan rumah membaca
+   BOUNTY.json yang kamu kirim.
+
+2. README.md -- jelaskan entry ini: programnya, award, window, bagaimana
+   masuk boontai (luncurkan boontai kamu sendiri lewat sponsor flow
+   make.fun, daftarkan alamatnya di BOUNTY.json), dan beri tiga badge
+   resmi make.fun yang masing-masing dibungkus Markdown link ke halaman
+   bounty: https://make.fun/badge/bounty-contributed-daily-20261130-1600.svg
+   plus versi rank dan reward untuk pemilik repo.
+
+3. LICENSE -- MIT.
+
+4. BOUNTY.json -- {"bounties": []} dulu (akan diisi alamat bounty nyata
+   nanti saat kamu luncurkan melalui sponsor flow).
+
+5. .makefun/owner.json -- {"wallet": "EEUHm51dgZ4qamjk7kQEsi53p2GEG2SaXfB4gy8x6BLf"}.
+
+Tulis main.ts lengkap (satu write_file penuh), lalu edit/metasikan
+kembali main.ts (write ulang atau patch relatif) supaya main.ts punya
+minimal dua message asisten yang menulis atau mengeditnya (thinking_revised).
+Sesuaikan file lain kalau perlu. Gunakan bahasa yang natural, jangan
+mengikuti template yang diberikan di sini, tulis kode dengan caramu sendiri.

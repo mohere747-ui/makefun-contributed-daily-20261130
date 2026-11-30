@@ -5,6 +5,8 @@ make.fun entry for **[bounty-contributed-daily-20261130-1600][bounty]**:
 $100 shared over the top 50 places — places go by the entry fees the counted
 entrants of your bounties paid, at the deadline's reading.
 
+Window: 2026-11-30T16:00:00Z → 2026-12-01T16:00:00Z (UTC).
+
 This repository holds the program (`main.ts`, Node 22, standard library only)
 that the house runs: it copies `BOUNTY.json` from the repository root to
 `/output/BOUNTY.json`, and the house reads the bounties named there.
